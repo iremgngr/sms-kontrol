@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "sms-kontrol-app",
+    "name": "SMS Kontrol",
     "slug": "sms-kontrol-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -10,6 +10,12 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.odikon.smskontrol",
+      "permissions": [
+        "android.permission.SEND_SMS",
+        "android.permission.RECEIVE_SMS",
+        "android.permission.READ_SMS"
+      ],
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -19,6 +25,14 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-dev-client"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "abef58a9-a058-4ea0-a2d6-2c96fe80054e"
+      }
     }
   }
 }

@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-permission android:name="android.permission.SEND_SMS" />
+  <uses-permission android:name="android.permission.RECEIVE_SMS" />
+  <uses-permission android:name="android.permission.READ_SMS" />
+
+  <!-- SMS özelliği olmayan cihazlarda (tablet vb.) da kurulabilsin -->
+  <uses-feature android:name="android.hardware.telephony" android:required="false" />
+</manifest>
